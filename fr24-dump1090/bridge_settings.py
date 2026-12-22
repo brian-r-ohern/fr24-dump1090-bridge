@@ -13,7 +13,7 @@ from urllib.request import Request, urlopen
 from option_layout import flatten_options, grouped_options, needs_migration
 from bridge_config import validate_options
 
-VERSION = '0.7.3'
+VERSION = '0.7.4-dev.1'
 TOKEN = secrets.token_urlsafe(32)
 LOCK = threading.RLock()
 LIMIT = 65536

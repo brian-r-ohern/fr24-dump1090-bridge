@@ -1,11 +1,12 @@
 name: FR24 dump1090 Bridge
-version: 0.7.3
+version: 0.7.4-dev.1
 slug: fr24_dump1090
 description: Normalizes a selected local aircraft data source into dump1090/readsb-compatible aircraft.json
   endpoints.
 url: https://github.com/brian-r-ohern/fr24-dump1090-bridge
 arch:
 - amd64
+- aarch64
 startup: services
 boot: auto
 init: false

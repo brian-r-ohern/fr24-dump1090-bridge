@@ -37,11 +37,11 @@ class DensityBridgeTests(unittest.TestCase):
         bridge.CFG.clear();bridge.CFG.update(self.original_cfg)
         self.temp.cleanup()
 
-    def request(self,path,payload=None):
+    def request(self,path,payload=None,*,timeout=5):
         request=Request(self.base+path,data=json.dumps(payload).encode() if payload is not None else None,
                         headers={'Content-Type':'application/json'})
         try:
-            response=urlopen(request,timeout=5)
+            response=urlopen(request,timeout=timeout)
         except HTTPError as exc:
             response=exc
         with response:

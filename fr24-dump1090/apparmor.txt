@@ -43,6 +43,7 @@ profile ADDON_SLUG flags=(attach_disconnected,mediate_deleted) {
   /run.sh rix,
 
   # Python runtime and bridge application
+  /usr/local/bin/python3{,.14} ix,
   /usr/bin/python3 ix,
   /usr/bin/python3.* ix,
   /opt/fr24_dump1090.py r,

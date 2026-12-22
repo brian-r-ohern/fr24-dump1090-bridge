@@ -217,7 +217,7 @@ class DensityEnvelopeHttpTests(bridge_tests.DensityBridgeTests):
             self.assertEqual(payload['products']['all']['populated_bins'],1)
             self.assertEqual(len(payload['products']['all']['envelope_segments']),1)
             self.assertEqual(len(payload['products']['all']['envelope_segments'][0]),2)
-            code,geo=self.request('/traffic-density/envelopes.geojson')
+            code,geo=self.request('/traffic-density/envelopes.geojson?start=2026-10-06&end=2026-10-06')
             self.assertEqual(code,200)
             self.assertEqual(geo['features'][0]['geometry']['type'],'LineString')
             self.assertEqual(self.request('/traffic-density/envelopes?start=bad')[0],400)

@@ -1,5 +1,9 @@
 > **Before installing an update, press Ctrl+Shift+R to refresh this page.**
 
+## v0.7.4-dev.1 — experimental ARM64 support
+
+The ARM64 image uses Debian, Python 3.14, Tini and single-threaded numerical libraries to support the Solace ARM64 wheel. AMD64 retains Alpine and S6. All five source options remain available. The slug, storage paths and existing options are unchanged. Native ARM64 and Supervisor validation are pending. Use a separate test system and back up configuration, coverage and density before testing.
+
 ## v0.7.3 — usability, history and reliability
 
 - Selected aircraft show a reported-destination × and dashed line that persist after popup closure and update with the aircraft until another track is selected.

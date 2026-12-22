@@ -37,7 +37,7 @@ Home predictions use constant observed velocity and approximate altitude referen
 
 For the alternate `flights\_js` source, configure the receiver host, HTTP port, username, and password. For `aircraft\_json`, configure the full URL of the dump1090/readsb-compatible feed.
 
-The app currently supports `amd64` Home Assistant systems and VMs.
+v0.7.4-dev.1 adds experimental `aarch64` alongside `amd64`. See [ARM64 validation](docs/arm64-dev.md).
 
 For authorized FAA SWIM TFMS or SFDPS, enter the subscription connection details described under [Input sources](#faa-swim-tfms).
 

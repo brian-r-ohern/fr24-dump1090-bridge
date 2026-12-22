@@ -13,7 +13,7 @@ class AirportHttpTests(unittest.TestCase):
     def test_bounded_lookup_and_no_feed_mutation(self):
         with patch.object(bridge.feed_consumers, 'record') as record:
             original = bridge.latest_data
-            status, data = self.request('/airport-lookup?codes=SYR,KSYR,ZZZZZZZZ')
+            status, data = self.request('/airport-lookup?codes=SYR,KSYR,ZZZZZZZZ', timeout=30)  # Cold airport index under ARM emulation
             self.assertEqual(status, 200)
             self.assertEqual(data['airports']['SYR'], data['airports']['KSYR'])
             self.assertIsNone(data['airports']['ZZZZZZZZ'])
