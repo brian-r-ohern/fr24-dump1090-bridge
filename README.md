@@ -1,4 +1,26 @@
 > **Before installing an update, press Ctrl+Shift+R to refresh this page.**
+
+> [!NOTE]
+> **Development Update — December 23, 2026**
+>
+> Active development is temporarily paused until late January 2027,
+> pending delivery of a new dual-frequency ADS-B receiver and
+> completion of a dedicated Raspberry Pi 5 ARM64 development
+> and testing environment.
+>
+> Once the new hardware is available, development will resume
+> with an emphasis on live receiver integration, native ARM64
+> validation, performance optimization and long-term stability.
+>
+> The current stable release remains available, and the
+> [experimental ARM64 pre-release](https://github.com/brian-r-ohern/fr24-dump1090-bridge/releases/tag/v0.7.4-dev.1)
+> is available for community evaluation.
+>
+> Bug reports, feature requests and evaluation feedback are
+> welcome during this period.
+>
+> Thank you for your patience and continued interest in the project.
+
 # FR24 dump1090 Bridge
 
 **Live Tracking and Statistics in Home Assistant**
